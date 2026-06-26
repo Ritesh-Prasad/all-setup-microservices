@@ -1,0 +1,1 @@
+export KOPS_STATE_STORE=s3://ritesh.k8s.local
